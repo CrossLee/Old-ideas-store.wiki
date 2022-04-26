@@ -18,3 +18,14 @@
 **I came up with the idea for fullPage.js when I had to build a website based on a full-screen slider effect. At that time there weren't any components designed to help developers in this task, so I had to code it all by myself.**
 
 专访原文：https://www.indiehackers.com/interview/making-15k-month-by-switching-my-freemium-product-to-paid-2771241389
+
+---
+其他 OIS：
+- [无人机的佣金](https://github.com/CrossLee/old-ideas-store/wiki/%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%9A%84%E4%BD%A3%E9%87%91)
+- [土豆的差价](https://github.com/CrossLee/old-ideas-store/wiki/%E5%9C%9F%E8%B1%86%E7%9A%84%E5%B7%AE%E4%BB%B7)
+- [指纹机器](https://github.com/CrossLee/old-ideas-store/wiki/%E6%8C%87%E7%BA%B9%E6%9C%BA%E5%99%A8)
+- [SS 的手工费](https://github.com/CrossLee/old-ideas-store/wiki/SS-%E7%9A%84%E6%89%8B%E5%B7%A5%E8%B4%B9)
+- [储值卡的秘密](https://github.com/CrossLee/old-ideas-store/wiki/%E5%82%A8%E5%80%BC%E5%8D%A1%E7%9A%84%E7%A7%98%E5%AF%86)
+- [从开源到订阅，月入 98K RMB](https://github.com/CrossLee/Old-ideas-store/wiki/%E4%BB%8E%E5%BC%80%E6%BA%90%E5%88%B0%E8%AE%A2%E9%98%85%EF%BC%8C%E6%9C%88%E5%85%A5-98K-RMB)
+
+欢迎 star 不错过每一期 OIS，也欢迎提交 PR 贡献。
